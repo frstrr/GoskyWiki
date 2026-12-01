@@ -4,7 +4,7 @@ title: AI 工具使用
 type: moc
 status: active
 created: 2026-04-10
-updated: 2026-11-16
+updated: 2026-12-01
 tags:
   - 导航/人工智能
   - 主题/AI工具
@@ -58,3 +58,4 @@ summary: 汇总 AI 编码助手、LLM API 使用技巧、成本优化、prompt �
 - [[50 来源资料/代码仓库/AI/Agent工具与中间件/Windows-MCP - Windows 桌面 Computer Use MCP|Windows-MCP - Windows 桌面 Computer Use MCP]]：Windows 原生 UIA 的 Computer Use MCP，任意 LLM 可操控桌面
 
 - [[50 来源资料/代码仓库/AI/Agent工具与中间件/冷咖啡 gpt6-Astra - 多 Agent 破甲工作台|冷咖啡 gpt6-Astra - 多 Agent 破甲工作台]]：多 AI 客户端开源破甲技能安装器 + coldcoffeeai 中转（资源索引，注意合规）
+- [[50 来源资料/代码仓库/AI/Agent运行时与编排/Antumi - 多 Agent 协作桌面工作台|Antumi - 多 Agent 协作桌面工作台]]：已有 Agent CLI 的多 Agent 桌面工作台（额度接力 / IM 答疑 / 手机协同）

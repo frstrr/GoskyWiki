@@ -4,7 +4,7 @@ title: AI 编程 Agent
 type: moc
 status: active
 created: 2026-06-18
-updated: 2026-12-01
+updated: 2026-12-02
 tags:
   - 导航/人工智能
   - 主题/AI编程Agent
@@ -35,6 +35,7 @@ summary: AI 编程 Agent 主题导航，用于组织 Agent 框架对比、OpenCo
 
 ## 来源资料
 
+
 - [[50 来源资料/文章/All Code Is Slop深度解析 - 如何让Agent写不出垃圾代码|All Code Is Slop深度解析]]：Lauren Tan（poteto）AI Engineer CODE 2026 演讲全文整理（含幻灯片图）
 - [[50 来源资料/代码仓库/AI/Skills与方法论/mattpocock skills - AI编程Agent Skills|mattpocock skills - AI编程Agent Skills]]
 
@@ -45,6 +46,7 @@ summary: AI 编程 Agent 主题导航，用于组织 Agent 框架对比、OpenCo
 - [[50 来源资料/代码仓库/游戏开发/unity-agent-plugin - Unity官方Agent技能插件|unity-agent-plugin - Unity官方Agent技能插件]]：Unity 官方 Agent Skills 插件（正文在游戏开发分类；Skill + CLI + 编辑器控制）
 - [[50 来源资料/代码仓库/游戏开发/awesome-gamedev-agent-skills - 多引擎游戏开发Agent Skills合集|awesome-gamedev-agent-skills - 多引擎游戏开发Agent Skills合集]]：多引擎游戏开发 77 Skills + 路由器（正文在游戏开发分类）
 
+- [[50 来源资料/代码仓库/AI/UI设计与美学/Impeccable - AI编程Agent设计词汇与反AI味检测|Impeccable - AI编程Agent设计词汇与反AI味检测]]：AI 编程 Agent 的设计词汇、PRODUCT.md/DESIGN.md 上下文与 62 条确定性反 AI 味检测规则
 ## 后续可扩展方向
 
 - Agent 记忆系统

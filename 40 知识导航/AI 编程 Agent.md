@@ -35,6 +35,8 @@ summary: AI 编程 Agent 主题导航，用于组织 Agent 框架对比、OpenCo
 
 ## 来源资料
 
+- [[50 来源资料/代码仓库/游戏开发/Claude-Code-Game-Studios - Claude Code 游戏工作室模板|Claude-Code-Game-Studios - Claude Code 游戏工作室模板]]：Claude Code 游戏工作室模板（正文在游戏开发分类；49 智能体、75 技能，Web / Godot 4 / Unity / Unreal 5）
+
 
 - [[50 来源资料/文章/All Code Is Slop深度解析 - 如何让Agent写不出垃圾代码|All Code Is Slop深度解析]]：Lauren Tan（poteto）AI Engineer CODE 2026 演讲全文整理（含幻灯片图）
 - [[50 来源资料/代码仓库/AI/Skills与方法论/mattpocock skills - AI编程Agent Skills|mattpocock skills - AI编程Agent Skills]]

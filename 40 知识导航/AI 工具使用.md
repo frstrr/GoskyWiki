@@ -4,7 +4,7 @@ title: AI 工具使用
 type: moc
 status: active
 created: 2026-04-10
-updated: 2026-12-01
+updated: 2026-12-21
 tags:
   - 导航/人工智能
   - 主题/AI工具
@@ -59,3 +59,4 @@ summary: 汇总 AI 编码助手、LLM API 使用技巧、成本优化、prompt �
 
 - [[50 来源资料/代码仓库/AI/Agent工具与中间件/冷咖啡 gpt6-Astra - 多 Agent 破甲工作台|冷咖啡 gpt6-Astra - 多 Agent 破甲工作台]]：多 AI 客户端开源破甲技能安装器 + coldcoffeeai 中转（资源索引，注意合规）
 - [[50 来源资料/代码仓库/AI/Agent运行时与编排/Antumi - 多 Agent 协作桌面工作台|Antumi - 多 Agent 协作桌面工作台]]：已有 Agent CLI 的多 Agent 桌面工作台（额度接力 / IM 答疑 / 手机协同）
+- [[50 来源资料/代码仓库/AI/Agent运行时与编排/Orca - 并行编程 Agent 桌面 IDE|Orca - 并行编程 Agent 桌面 IDE]]：并行 worktree 的 Agent IDE，BYO 订阅，Slack/GitHub/Linear Bot 与手机跟进

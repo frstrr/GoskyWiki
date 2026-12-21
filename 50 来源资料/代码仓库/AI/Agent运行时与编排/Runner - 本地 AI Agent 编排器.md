@@ -4,7 +4,7 @@ title: Runner - 本地 AI Agent 编排器
 type: source
 status: active
 created: 2026-09-09
-updated: 2026-09-09
+updated: 2026-12-21
 tags:
   - 来源/代码仓库
   - 主题/AI
@@ -192,9 +192,11 @@ docs/
 
 ## Related
 
+
 - [[50 来源资料/代码仓库/AI/Agent运行时与编排/Luvus - AI Agent 任务控制中心|Luvus - AI Agent 任务控制中心]]
 - [[50 来源资料/代码仓库/AI/Agent运行时与编排/AionUi - 开源 Multi-AI Agent Cowork 桌面应用|AionUi - 开源 Multi-AI Agent Cowork 桌面应用]]
 - [[50 来源资料/代码仓库/AI/Agent运行时与编排/Edict - 三省六部制 Multi-Agent 编排|Edict - 三省六部制 Multi-Agent 编排]]
 - [[50 来源资料/代码仓库/AI/Agent运行时与编排/FastClaw - Go 轻量多 Agent 运行时|FastClaw - Go 轻量多 Agent 运行时]]
 - [[40 知识导航/AI 编程 Agent|AI 编程 Agent]]
 - [[40 知识导航/AI 工具使用|AI 工具使用]]
+- [[50 来源资料/代码仓库/AI/Agent运行时与编排/Orca - 并行编程 Agent 桌面 IDE|Orca - 并行编程 Agent 桌面 IDE]]
